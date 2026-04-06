@@ -1,0 +1,9 @@
+node_modules/
+Lib/
+Include/
+Scripts/
+share/
+pyvenv.cfg
+.env
+__pycache__/
+*.log
